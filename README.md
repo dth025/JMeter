@@ -16,15 +16,15 @@ Hệ thống được thiết lập giả lập mức tải cơ bản với các
 
 * **Cấu hình Thread Group trong JMeter:**
   Mô tả: Thiết lập số lượng người dùng và thời gian chạy giả lập.
-  ![Cấu hình Thread Group](images/01_thread_group.png)
+  ![Cấu hình Thread Group](63ad46eb-6ddc-4f67-a69a-5a3a2ad898ec.jpg)
 
 * **Kết quả chi tiết các lượt chạy (View Results Tree):**
   Mô tả: Tất cả 10 yêu cầu gửi đi đều được xử lý thành công (hiển thị màu xanh).
-  ![Kết quả View Results Tree](images/02_view_results_tree.png)
+  ![Kết quả View Results Tree](7fb33403-7ae9-4922-bac9-0f3cd2d636ed.jpg)
 
 * **Bảng thống kê hiệu năng (Summary Report):**
   Mô tả: Thống kê thời gian phản hồi, dung lượng và tỷ lệ lỗi của hệ thống dưới mức tải.
-  ![Bảng thống kê Summary Report](images/03_summary_report.png)
+  ![Bảng thống kê Summary Report](b7a75725-4c4d-4988-ae48-557b21085c88.jpg)
 
 ### 4. Nhận xét kết quả kiểm thử
 * Hệ thống phản hồi rất tốt dưới mức tải 10 người dùng cùng lúc.
